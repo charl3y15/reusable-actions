@@ -59,7 +59,7 @@ jobs:
       # - name: Lint code
       #   run: npm run lint || echo "No lint command configured"
       - name: Prettify code
-        uses: creyD/prettier_action@v4.6
+        uses: creyD/prettier_action@v4.7.0
         with:
           prettier_options: "--write **/*.{json,css,html}"
           github_token: ${{ secrets.GH_PAT }}
